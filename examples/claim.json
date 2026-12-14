@@ -1,0 +1,7 @@
+{
+  "workload": "support-chat-v1",
+  "metric": "time to first token",
+  "unit": "ms",
+  "claimed": 200,
+  "tolerance_pct": 5
+}

@@ -1,0 +1,6 @@
+{
+  "workload": "support-chat-v1",
+  "metric": "time to first token",
+  "unit": "ms",
+  "samples": [198, 208, 202, 205, 207]
+}
