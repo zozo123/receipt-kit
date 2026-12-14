@@ -9,12 +9,14 @@ you collected them.
 
 ## 10-minute quickstart
 
-use python 3.8+ from the kit directory. no installs, credentials, or network.
+use [uv](https://docs.astral.sh/uv/) from the kit directory. uv brings the
+python. no credentials, or network after `uv sync`.
 
 1. **minutes 0–2: see both outcomes.**
 
    ```sh
-   python3 receipt.py demo
+   uv sync
+   uv run receipt.py demo
    ```
 
    open `demo/green/receipt.md` and `demo/red/receipt.md`. both claim 200 ms
@@ -36,7 +38,7 @@ use python 3.8+ from the kit directory. no installs, credentials, or network.
 3. **minutes 7–10: check and share.**
 
    ```sh
-   python3 receipt.py check claim.json runs.json
+   uv run receipt.py check claim.json runs.json
    ```
 
    this replaces `receipt.md` and `receipt.json` in the current directory.
@@ -53,7 +55,7 @@ only labels, results, input hashes, command paths and python/platform details
 are shared in the receipts. keep labels and paths free of secrets. prompts
 are not needed and nothing is sent anywhere.
 
-run the tests with `python3 -m unittest -v`.
+run the tests with `uv run python -m unittest -v`.
 
 ## license
 

@@ -105,7 +105,8 @@ def check(claim_path, runs_path, out=Path(".")):
     runs, runs_hash = read_input(runs_path)
     receipt = compare(claim, runs)
     receipt["reproduce_command"] = shlex.join([
-        "python3", relative_path(__file__, out), "check",
+        "uv", "run", "--project", relative_path(Path(__file__).parent, out),
+        relative_path(__file__, out), "check",
         relative_path(claim_path, out), relative_path(runs_path, out),
     ])
     receipt["environment"] = {

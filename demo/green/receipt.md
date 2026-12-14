@@ -9,7 +9,7 @@ workload: `support-chat-v1` · metric: `time to first token` · unit: `ms`
 ## reproduce from this directory
 
 ```sh
-python3 ../../receipt.py check ../../examples/claim.json ../../examples/runs.json
+uv run --project ../.. ../../receipt.py check ../../examples/claim.json ../../examples/runs.json
 ```
 
 ## environment

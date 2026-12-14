@@ -10,7 +10,7 @@
   "tolerance_pct": 5,
   "aggregation": "mean",
   "sample_count": 5,
-  "reproduce_command": "python3 ../../receipt.py check ../../examples/claim.json ../../examples/runs.json",
+  "reproduce_command": "uv run --project ../.. ../../receipt.py check ../../examples/claim.json ../../examples/runs.json",
   "environment": {
     "python": "CPython 3.12.3",
     "platform": "Linux 7.0.0-56-generic x86_64"

@@ -1,0 +1,9 @@
+[project]
+name = "receipt-kit"
+version = "0.1.1"
+description = "claimed vs measured: red/green inference receipt"
+requires-python = ">=3.9"
+dependencies = []
+
+[tool.uv]
+package = false
